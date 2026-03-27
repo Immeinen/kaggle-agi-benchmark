@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Kaggle Benchmarks local artifacts
+*.task.json
+.kbench/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Thumbnail submission debris (intermediate base64/variant artifacts)
+b64_*.txt
+thumbnail.b64
+thumbnail_opt.b64
+thumbnail_16.png
+thumbnail_opt.jpg
+thumbnail_opt.png
+thumbnail_v2_opt.png
